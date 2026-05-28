@@ -199,14 +199,6 @@ npm start
 - **MONGODB_URI** must be configured.
 - Email OAuth2 variables are required only if you want email sending to work.
 
-## What I changed in this repo
-- Updated `.gitignore` to remove incorrect ignores of real source files under `src/`.
-- `.gitignore` now ignores only standard required items:
-  - `node_modules/`
-  - `logs/`, `*.log`
-  - `coverage/`, `nyc_output/`
-  - `dist/`, `build/`
-  - `.env`, `.env.*`, and `./env`
 
 ## Notes / Caveats
 - Token is stored in a cookie named `token`.
