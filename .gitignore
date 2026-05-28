@@ -1,0 +1,17 @@
+# Node dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Test/coverage/build outputs
+coverage/
+nyc_output/
+dist/
+build/
+
+# Environment / secrets
+.env
+.env.*
+./env
