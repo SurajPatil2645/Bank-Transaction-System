@@ -7,6 +7,10 @@ const cookieParser = require('cookie-parser');
 
 app.use(cookieParser());
 
+app.get('/', (req, res) => {
+  res.send('Server is running');
+});
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use('/api/auth', authRoutes);
